@@ -1,4 +1,4 @@
-# Email Manager App
+# Team Sync Hub
 
 Ứng dụng quản lý email tích hợp với Gmail và Office 365 sử dụng APIs.
 
